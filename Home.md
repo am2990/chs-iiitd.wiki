@@ -1,6 +1,6 @@
 ##Project Overview##
 
-Please see [here](http://apurvm.github.io/research/mobile-centric-environment-for-healthcare-delivery/)
+Please see [this](http://apurvm.github.io/research/mobile-centric-environment-for-healthcare-delivery/) for overview and setup instructions.
 
 ##Task List##
 
